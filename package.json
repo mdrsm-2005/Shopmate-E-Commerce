@@ -1,0 +1,13 @@
+{
+  "name": "mern-ecommerce-app",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "start-server": "cd server && npm start",
+    "start-client": "cd client && npm run dev",
+    "dev": "npx concurrently \"npm run start-server\" \"npm run start-client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
